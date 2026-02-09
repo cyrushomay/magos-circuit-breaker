@@ -1,0 +1,20 @@
+{
+  "name": "@magos/circuit-breaker",
+  "version": "0.1.0",
+  "description": "Circuit breaker for multi-platform agent coordination",
+  "main": "circuit-breaker.ts",
+  "type": "module",
+  "keywords": [
+    "circuit-breaker",
+    "reliability",
+    "multi-agent",
+    "platform-coordination",
+    "fault-tolerance"
+  ],
+  "author": "ofthemagos",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cyrus-gh/circuit-breaker"
+  }
+}
